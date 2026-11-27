@@ -1,0 +1,33 @@
+# ===== CLion / IDE =====
+.idea/
+cmake-build-*/
+*.iml
+
+# ===== 构建产物 =====
+build/
+Debug/
+Release/
+*.o
+*.obj
+*.d
+*.su
+*.elf
+*.map
+*.bin
+*.hex
+*.lst
+
+# ===== 临时备份 / 诊断文件 =====
+*.bak
+*.bak_*
+*.orig
+main_direct.c
+main_calib.c
+main_check.c
+main_probe.c
+main_onepulse.c
+main_assignment.c
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
